@@ -1,58 +1,27 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>75 E 23rd walkthrough</title>
+<title>75 E 23rd in 3D</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:,">
 <meta name="robots" content="noindex,nofollow,noimageindex">
-<meta name="description" content="Walk through the main floor in 3D, rebuilt from the listing photos.">
-<meta property="og:image" content="https://nirvairsndhu.github.io/75-e-23rd/preview.jpg"><meta property="og:title" content="75 E 23rd Avenue in 3D"><meta property="og:description" content="Walk through the main floor, rebuilt from the listing photos.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<meta name="description" content="A 30-second look, then walk through the main floor yourself.">
+<meta property="og:title" content="75 E 23rd in 3D"><meta property="og:description" content="A 30-second look, then walk through the main floor yourself.">
+<meta property="og:image" content="https://nirvairsndhu.github.io/75-e-23rd/preview.jpg"><meta property="og:url" content="https://nirvairsndhu.github.io/75-e-23rd/"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#141413,#f4f3f0);--soft:light-dark(#5b5a56,#b5b3ad);--plane:light-dark(#e6e6e2,#2a2a28);--go:#ffe600}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
-button{font:500 15px/1 "Hanken Grotesk",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:0;min-height:44px;padding:0 15px;cursor:pointer}
-button:hover{background:var(--plane)}button[aria-pressed=true]{background:var(--go);color:#141413}
-:focus-visible{outline:3px solid #0a5cff;outline-offset:2px}
-#view{position:relative;height:calc(100% - 48px);min-height:480px;background:#d9d2c8;overflow:hidden}
-canvas#c{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}canvas#c.drag{cursor:grabbing}canvas#c.measure{cursor:crosshair}
-#title{position:absolute;left:0;top:0;background:var(--bg);padding:14px 18px;max-width:min(330px,62vw)}
-h1{font-size:21px;line-height:1.15;font-weight:600;margin:0 0 3px}#title p{margin:0;font-size:14px;line-height:1.35;color:var(--soft)}
-#bar{position:absolute;left:0;right:0;bottom:0;margin:auto;width:max-content;display:flex;max-width:100%;overflow-x:auto;background:var(--bg);scrollbar-width:none}#bar button{flex:none}
-#map{position:absolute;right:0;top:0;width:118px;background:var(--bg);padding:8px}#map svg{display:block;width:100%;cursor:pointer}#map svg:focus-visible{outline-offset:-3px}
-#shots.on~#bar{width:100%;justify-content:safe center}
-#more{display:grid;place-items:center;height:48px;background:var(--plane);font-weight:500;font-size:15px}
-#say{position:absolute;left:50%;bottom:60px;transform:translateX(-50%);background:var(--bg);padding:10px 14px;font-size:15px;line-height:1.35;max-width:min(520px,calc(100% - 24px));width:max-content;text-align:center}#say:empty{display:none}
-#shots{position:absolute;left:0;right:0;bottom:44px;background:var(--bg);display:none;padding:10px 12px}#shots.on{display:block}
-#strip{display:flex;gap:6px;overflow-x:auto}#strip button{flex:none;padding:0;width:92px;min-height:62px;height:62px;background-size:cover;background-position:center;border:3px solid transparent}#strip button[aria-pressed=true]{border-color:var(--go)}
-#mixrow{display:flex;gap:10px;align-items:center;font-size:14px;margin-bottom:8px}#mix{flex:1;accent-color:var(--ink);height:30px}
-#load{position:absolute;inset:0;display:grid;place-content:center;text-align:center;background:var(--bg);gap:12px;padding:20px}#load h2{margin:0;font-size:clamp(28px,5vw,44px);line-height:1.05;font-weight:500}#load p{margin:0;color:var(--soft)}#load i{display:block;height:6px;background:var(--plane)}#load b{display:block;height:6px;width:0;background:var(--go)}
-.band{padding:clamp(36px,5vw,68px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
-.band h2{font-size:clamp(26px,3.6vw,40px);line-height:1.08;font-weight:500;margin:0 0 14px;max-width:22ch;text-wrap:balance}.band p{max-width:66ch;margin:0 0 14px}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px clamp(28px,5vw,72px)}
-.plane{background:var(--plane)}dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:9px 22px}dt{color:var(--soft)}dd{margin:0;font-weight:500}
-#up{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:22px}#up figure{flex:none;width:min(420px,82vw);margin:0;scroll-snap-align:start}#up img{width:100%;display:block;aspect-ratio:3/2;object-fit:cover}figcaption{font-size:14px;color:var(--soft);padding-top:6px}
-.nav{display:flex;gap:6px;margin-top:12px}.plane button{background:var(--bg)}a{color:inherit}small{font-size:14px;color:var(--soft)}
-@media(max-width:640px){#map{width:84px;padding:5px}#title{padding:10px 12px}h1{font-size:18px}#title p{font-size:13px}#bar button{padding:0 12px}}
-</style></head><body>
-<main id="view">
-<canvas id="c" tabindex="0" aria-label="3D view of the main floor. Drag to look, use W A S D or arrow keys to walk, or tap the floor to move there."></canvas>
-<div id="title"><h1>75 E 23rd Avenue</h1><p>Main floor of Unit 1, rebuilt from its listing photos. Concept demo, not commissioned by the listing agent.</p></div>
-<div id="map"><svg id="plan" viewBox="-.25 -8.65 5.2 14" tabindex="0" role="button" aria-label="Floor plan. Click a spot to go there."></svg></div>
-<div id="say" role="status"></div>
-<div id="shots"><div id="mixrow"><label for="mix">3D model</label><input id="mix" type="range" min="0" max="100" value="0"><span>Photo</span></div><div id="strip"></div></div>
-<div id="bar"><button id="bTour" aria-pressed="false">Guided tour</button><button id="bPhoto" aria-pressed="false">Compare with photos</button><button id="bMeas" aria-pressed="false">Measure</button><button id="bInf" aria-pressed="false">Show inferred areas</button><button id="bFull" aria-pressed="false">Full screen</button></div>
-<div id="load"><h2>75 E 23rd Avenue</h2><p id="lt">Loading the walkthrough</p><i><b id="lb"></b></i></div>
-</main>
-<a id="more" href="#about">About the home and how this was made</a>
-<section class="band" id="about"><div class="in two"><div><h2>The home</h2><p>A new side-by-side duplex off Main Street with a split-level main floor. The dining room sits a step above the kitchen, and the living room opens to a north-facing patio.</p><p>The listing for Unit 2 uses photos taken in Unit 1, so this walkthrough shows Unit 1. Finishes, layout direction and furniture in Unit 2 should be confirmed in person.</p></div>
-<dl><dt>Listing</dt><dd>Unit 2, 75 E 23rd Avenue, Vancouver</dd><dt>MLS®</dt><dd>R3190009</dd><dt>Price</dt><dd>$2,349,000</dd><dt>Size</dt><dd>1,696 sq ft</dd><dt>Rooms</dt><dd>3 bedrooms, 3 bathrooms</dd><dt>Listed by</dt><dd>Rob Zwick PREC*, Stilhavn Real Estate Services</dd></dl></div>
-<div class="in"><small>Listing details as published on December 24, 2026. They may change.</small></div></section>
-<section class="band plane"><div class="in"><h2>Upstairs and outside, in photos</h2><p>Each of these rooms was photographed from only one or two angles. That is too few to rebuild accurately, so they are shown as they were taken.</p><div id="up" tabindex="0" aria-label="Photo gallery"></div><div class="nav"><button id="prev">Previous</button><button id="next">Next</button></div></div></section>
-<section class="band"><div class="in two"><div><h2>What is measured and what is inferred</h2><p>Thirteen main-floor photos were used to work out where the camera stood each time. Walls, cabinets, stairs and windows were then placed to match those photos and the published floor plan, and the photos were projected back onto them.</p><p>Overall room width and length agree with the floor plan to about 1 percent. Treat on-screen measurements as approximate.</p></div>
-<div><h2>Where it is weaker</h2><p>About 60 percent of the surfaces you can see carry detail taken directly from a photo. The rest were hidden or out of frame and were filled in from their surroundings. Turn on “Show inferred areas” to see them in blue.</p><p>The tap, sink, lights, stools, armchair, dining table and dining chairs are simplified models, placed and shaped from the photos. Small items such as plants and countertop objects lose detail from the side, and are hidden from behind. The view through the windows is a flat backdrop.</p><p><small>Photographs belong to their owners and are used here only to demonstrate this to the listing agent.</small></p></div></div></section>
-<script src="engine.js"></script>
-<script src="app.js"></script>
-</body></html>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#141413;font:18px/1.5 "Hanken Grotesk",system-ui,sans-serif}
+main{width:min(1120px,100%,calc((100svh - 250px)*16/9));min-width:min(100%,640px);margin:auto;padding:clamp(20px,4vh,44px) 20px 40px}
+h1{font-size:clamp(30px,4.4vw,46px);line-height:1.05;font-weight:500;margin:0 0 20px}
+video{display:block;width:100%;aspect-ratio:16/9;background:#d9d2c8}
+.row{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;margin-top:20px}
+.go{flex:none;background:#ffe600;color:#141413;font-weight:500;text-decoration:none;padding:15px 22px}
+.go:hover{background:#f2da00}:focus-visible{outline:3px solid #0a5cff;outline-offset:3px}
+p{margin:0;flex:1 1 320px;font-size:15px;line-height:1.45;color:#5b5a56;max-width:60ch}
+@media(max-width:560px){main{padding-inline:0}h1,.row{margin-inline:18px}.go{width:100%;text-align:center}}
+</style></head><body><main>
+<h1>75 E 23rd in 3D</h1>
+<video src="video.mp4" poster="poster.jpg" autoplay muted playsinline controls preload="auto" aria-label="30-second silent video: a listing photo turns into a 3D room, then the camera walks through the main floor"></video>
+<div class="row"><a class="go" href="walk/">Walk through it yourself</a>
+<p>Built from 13 listing photos and the floor plan. Shows the main floor of Unit 1. Some furniture is simplified, and areas the photos missed are filled in. Concept demo, not commissioned by the listing agent.</p></div>
+</main></body></html>
